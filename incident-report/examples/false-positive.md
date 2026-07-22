@@ -1,0 +1,3 @@
+The monitoring platform generated an alert after detecting anomalous outbound traffic from host SRV-APP-02 on 2026-07-01 at 10:45 UTC. The event was triggered by the IDS after identifying communications over TCP/9092 toward an internal Apache Kafka broker, exceeding the expected traffic baseline.
+
+Following log analysis, packet inspection and validation with the infrastructure team, the traffic was confirmed to correspond to legitimate Kafka message replication during a scheduled synchronization process. No indicators of compromise, unauthorized access attempts or malicious payloads were identified. The event is therefore classified as a false positive and has been documented accordingly.
